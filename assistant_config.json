@@ -1,0 +1,12 @@
+{
+  "api_key": "",
+  "ai_engine": "\ud83d\udd0e Google Public AI (Clean Reply - 0\u20b9, No Key)",
+  "gemini_model": "gemini-2.5-flash",
+  "keywords": "",
+  "alpha": 0.77,
+  "always_on_top": false,
+  "stealth_enabled": true,
+  "hide_taskbar": false,
+  "capture_mode": "Teams Desktop (With Speaker Names)",
+  "sound_enabled": true
+}

@@ -1,0 +1,6 @@
+@"
+webview_profile/
+__pycache__/
+*.pyc
+.env
+"@ | Out-File -FilePath .gitignore -Encoding ascii
